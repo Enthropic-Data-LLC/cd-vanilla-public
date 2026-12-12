@@ -152,6 +152,8 @@ go build -o cdcell ./cmd/cdcell
 | `.cell` / `.celz` / `.cdpub` / `.cdkey` | ✅ |
 | Mitosis lineage (`prev_hash`) | ✅ via `CreateOptions.PrevHash` |
 
+Building needs Go 1.25 or newer (`go.mod`).
+
 ## Tests
 
 ```bash
